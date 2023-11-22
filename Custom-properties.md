@@ -1,8 +1,17 @@
 #toelichting custom properties op de living-style-guide
 
-Ik heb custom properties gebruikt voor de primary button.
+Ik heb custom properties gebruikt voor de primary button. Ik heb nog niet eerder gewerkt met custom properties dus voor nu heb ik het  vooral op de kleuren en typografie toegepast
+
+```
+:root {
+  --background-button: #46aa64;
+  --main-font:Arial, Helvetica, sans-serif;
+  --main-text-color:#fff;
+  --primary-text-color: #272932;
+}
+```
  
-After: 
+
 
 ```
 .button-primary {
