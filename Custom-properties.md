@@ -4,6 +4,23 @@ Ik heb custom properties gebruikt voor de primary button. Ik heb nog niet eerder
 
 
 
+```
+.button-primary {
+  width: 10.7em;
+  margin: 0.75em 2em;
+  padding: 1em;
+  padding-top: 0.9em;
+  font-size: 1em;
+  text-align: center;
+  border-radius: 2.5em;
+  border-style: none;
+  color: #272932;
+  background-color: #46aa64;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+```
 
 
 
