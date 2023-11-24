@@ -2,10 +2,11 @@
 
 Ik heb een aantal custom properties toegepast op de hallen styleguide en op mijn we love webpage. 
 
+## Werkwijze
 
+Ik heb nog niet eerder gewerkt met custom properties, maar wel heb ik gezien hoe andere klasgenoten het gebruiken. Zo zag ik dat er op de styleguide al best veel werd gewerkt met custom properties. Daarom had ik besloten om een klein deel van de website te pakken waar het nog niet werd gedaan en heb ik het ietsjes uitgebreiden toegepast op mijn we-love-webpage. 
 
-
-In de bovenste code staat de before en daaronder after
+Hieronder staan een aantal voorbeelden. In de eerste voorbeeld zie je een before, dus voordat de customproperties werden toegepast. Daaronder zie je hoe het eruit ziet nadat ik heb geprobeerd zo veel mogelijk aan te passen. 
 
 ### CustomPropDeel1
 
