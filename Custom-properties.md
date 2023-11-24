@@ -1,6 +1,9 @@
 # toelichting custom properties 
 
-Ik heb custom properties gebruikt voor de primary button. Ik heb nog niet eerder gewerkt met custom properties dus voor nu heb ik het  vooral op de kleuren en typografie toegepast. 
+Ik heb een aantal custom properties toegepast op de hallen styleguide en op mijn we love webpage. 
+
+
+
 
 In de bovenste code staat de before en daaronder after
 
